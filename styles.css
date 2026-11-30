@@ -352,6 +352,15 @@ input {
   text-transform: uppercase;
 }
 
+.eyebrow {
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+
+.eyebrow-part {
+  white-space: nowrap;
+}
+
 .eyebrow-dot {
   width: 7px;
   height: 7px;
@@ -1123,13 +1132,13 @@ input {
 }
 
 .safety-pill--top {
-  top: 18%;
-  left: -4%;
+  top: 10%;
+  left: -6%;
 }
 
 .safety-pill--bottom {
-  right: -2%;
-  bottom: 18%;
+  right: -6%;
+  bottom: 4%;
 }
 
 .stories {
@@ -1441,7 +1450,35 @@ input {
   }
 
   .safety-art {
-    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    min-height: 0;
+    padding-block: 8px;
+  }
+
+  .safety-glow {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .safety-shield {
+    position: relative;
+    transform: none;
+  }
+
+  .safety-pill {
+    position: static;
+  }
+
+  .safety-pill--top {
+    order: -1;
+  }
+
+  .safety-pill--bottom {
+    order: 1;
   }
 
   .join-panel {
@@ -1513,6 +1550,17 @@ input {
     display: none;
   }
 
+  .eyebrow {
+    justify-content: center;
+    gap: 2px 10px;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+
+  .eyebrow-sep {
+    display: none;
+  }
+
   .hero h1 {
     font-size: clamp(2.6rem, 10vw, 3.6rem);
   }
@@ -1560,14 +1608,6 @@ input {
   .feature-grid,
   .story-grid {
     grid-template-columns: 1fr;
-  }
-
-  .safety-pill--top {
-    left: 0;
-  }
-
-  .safety-pill--bottom {
-    right: 0;
   }
 
   .join-form-row {
